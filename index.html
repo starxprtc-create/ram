@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Vision Computer Institute</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#0d47a1;
+    color:#fff;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#ff9800;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    color:#0d47a1;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:10px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+.testimonial{
+    background:white;
+    padding:20px;
+    border-left:5px solid #0d47a1;
+    margin-bottom:20px;
+    border-radius:5px;
+}
+
+.contact{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media(max-width:768px){
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h2{
+font-size:36px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Tech Vision Institute</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<div>
+<h2>Learn Computer Skills for Your Future</h2>
+<p>Professional Computer Education with Experienced Trainers</p>
+<a href="#contact" class="btn">Enroll Now</a>
+</div>
+</section>
+
+<section id="courses">
+<h2 class="title">Our Courses</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Basic Computer</h3>
+<p>Windows, MS Word, Excel, PowerPoint & Internet.</p>
+</div>
+
+<div class="card">
+<h3>Tally Prime</h3>
+<p>Accounting, GST, Payroll & Inventory Management.</p>
+</div>
+
+<div class="card">
+<h3>Programming</h3>
+<p>C, C++, Java, Python, Web Development.</p>
+</div>
+
+<div class="card">
+<h3>Graphic Design</h3>
+<p>Photoshop, Illustrator & CorelDRAW.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80">
+</div>
+
+<div>
+
+<h2 class="title">About Us</h2>
+
+<p>
+Tech Vision Computer Institute provides quality education with practical training.
+Our mission is to prepare students for successful careers in IT and business.
+</p>
+
+<br>
+
+<p>
+✔ Experienced Faculty<br><br>
+✔ Practical Labs<br><br>
+✔ Job Assistance<br><br>
+✔ Affordable Fees
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">Our Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=600&q=80">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Student Reviews</h2>
+
+<div class="testimonial">
+⭐⭐⭐⭐⭐
+<p>"Excellent institute with practical learning and supportive teachers."</p>
+<b>- Rahul Sharma</b>
+</div>
+
+<div class="testimonial">
+⭐⭐⭐⭐⭐
+<p>"Best place for Tally and Computer Courses."</p>
+<b>- Priya Singh</b>
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<br>
+
+<p><strong>📍 Address:</strong> Your City, India</p>
+
+<p><strong>📞 Phone:</strong> +91 9876543210</p>
+
+<p><strong>📧 Email:</strong> info@techvision.com</p>
+
+<br>
+
+<a href="#" class="btn">Apply Online</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Tech Vision Computer Institute. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
